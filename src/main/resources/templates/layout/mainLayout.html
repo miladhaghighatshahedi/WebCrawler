@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="fa" xmlns="http://www.w3.org/1999/xhtml" xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" th:href="@{/img/icon.png}" type="image/x-icon"/>
+
+    <link rel="stylesheet" type="text/css" th:href="@{/css/bootstrap.min.css}"/>
+    <!-- CSS Files -->
+    <link rel="stylesheet"  type="text/css"  th:href="@{/css/bootstrap.min.css}" />
+    <link rel="stylesheet"  type="text/css"  th:href="@{/css/plugins.min.css}" />
+    <link rel="stylesheet"  type="text/css"  th:href="@{/css/crawler.min.css}" />
+    <link rel="stylesheet"  type="text/css"  th:href="@{/css/fonts.min.css}" />
+
+    <title>mainLayout</title>
+</head>
+<body>
+    <div class="wrapper">
+        <div th:replace="fragments/sidebar-user :: sidebar-user">sidebar-user</div>
+        <div class="main-panel">
+            <div th:replace="fragments/navigation :: navigation">navigation</div>
+            <div layout:fragment="content"></div>
+            <div th:replace="fragments/footer :: footer">footer</div>
+        </div>
+    </div>
+
+    <!--   Core JS Files   -->
+    <script th:src="@{/js/jquery-3.7.1.min.js}"></script>
+    <script th:src="@{/js/popper.min.js}"></script>
+    <script th:src="@{/js/bootstrap.min.js}"></script>
+    <!-- jQuery Scrollbar -->
+    <script th:src="@{/js/jquery.scrollbar.min.js}"></script>
+    <!-- charts -->
+    <script th:src="@{/js/chart.min.js}"></script>
+    <!-- crawler JS -->
+    <script th:src="@{/js/crawler.min.js}"></script>
+<!--    <script>-->
+<!--        var lineChart = document.getElementById("lineChart").getContext("2d");-->
+
+
+<!--        var myLineChart = new Chart(lineChart, {-->
+<!--            type: "line",-->
+<!--            data: {-->
+<!--                labels: [-->
+<!--                    "Jan",-->
+<!--                    "Feb",-->
+<!--                    "Mar",-->
+<!--                    "Apr",-->
+<!--                    "May",-->
+<!--                    "Jun",-->
+<!--                    "Jul",-->
+<!--                    "Aug",-->
+<!--                    "Sep",-->
+<!--                    "Oct",-->
+<!--                    "Nov",-->
+<!--                    "Dec",-->
+<!--                ],-->
+<!--                datasets: [-->
+<!--                    {-->
+<!--                        label: "Active Users",-->
+<!--                        borderColor: "#1d7af3",-->
+<!--                        pointBorderColor: "#FFF",-->
+<!--                        pointBackgroundColor: "#1d7af3",-->
+<!--                        pointBorderWidth: 2,-->
+<!--                        pointHoverRadius: 4,-->
+<!--                        pointHoverBorderWidth: 1,-->
+<!--                        pointRadius: 4,-->
+<!--                        backgroundColor: "transparent",-->
+<!--                        fill: true,-->
+<!--                        borderWidth: 2,-->
+<!--                        data: [-->
+<!--                            542, 480, 430, 550, 530, 453, 380, 434, 568, 610, 700, 900,-->
+<!--                        ],-->
+<!--                    },-->
+<!--                ],-->
+<!--            },-->
+<!--            options: {-->
+<!--                responsive: true,-->
+<!--                maintainAspectRatio: false,-->
+<!--                legend: {-->
+<!--                    position: "bottom",-->
+<!--                    labels: {-->
+<!--                        padding: 10,-->
+<!--                        fontColor: "#1d7af3",-->
+<!--                    },-->
+<!--                },-->
+<!--                tooltips: {-->
+<!--                    bodySpacing: 4,-->
+<!--                    mode: "nearest",-->
+<!--                    intersect: 0,-->
+<!--                    position: "nearest",-->
+<!--                    xPadding: 10,-->
+<!--                    yPadding: 10,-->
+<!--                    caretPadding: 10,-->
+<!--                },-->
+<!--                layout: {-->
+<!--                    padding: { left: 15, right: 15, top: 15, bottom: 15 },-->
+<!--                },-->
+<!--            },-->
+<!--        });-->
+<!--        -->
+<!--    </script>-->
+</body>
+</html>
+

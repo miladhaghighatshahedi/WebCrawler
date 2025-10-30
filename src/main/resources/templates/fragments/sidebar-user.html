@@ -1,0 +1,146 @@
+<div class="sidebar" dir="rtl"  data-background-color="white" th:fragment="sidebar-user">
+    <!-- Sidebar -->
+
+        <div class="sidebar-logo">
+            <div class="logo-header" data-background-color="red2">
+                <div class="nav-toggle">
+                    <button class="btn btn-toggle toggle-sidebar">
+                        <i class="gg-menu-right"></i>
+                    </button>
+                    <button class="btn btn-toggle sidenav-toggler">
+                        <i class="gg-menu-left"></i>
+                    </button>
+                </div>
+                <button class="topbar-toggler more">
+                    <i class="gg-more-vertical-alt"></i>
+                </button>
+            </div>
+        </div>
+        <div class="sidebar-wrapper scrollbar scrollbar-inner">
+            <div class="sidebar-content">
+                <ul class="nav nav-secondary">
+
+                    <li class="nav-section">
+                        <span class="sidebar-mini-icon">
+                          <i class="fa fa-ellipsis-h"></i>
+                        </span>
+                        <h4 class="text-section">پیشخوان کاربر</h4>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="/user">
+                            <i class="fas fa-store"></i>
+                            <p>خانه</p>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a data-bs-toggle="collapse" href="#product">
+                            <span class="caret"></span>
+                            <i class="fab fa-codepen"></i>
+                            <p>محصولات</p>
+                        </a>
+                        <div class="collapse" id="product">
+                            <ul class="nav nav-collapse">
+                                <li>
+                                    <a href="/user/product">
+                                        <span class="sub-item">افزودن محصول</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <a data-bs-toggle="collapse" href="#analysis">
+                            <span class="caret"></span>
+                            <i class="fas fa-level-up-alt"></i>
+                            <p>آمار بازدید</p>
+                        </a>
+                        <div class="collapse" id="analysis">
+                            <ul class="nav nav-collapse">
+                                <li>
+                                    <a href="/user/analysis">
+                                        <span class="sub-item">نمایش بازدید</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <a data-bs-toggle="collapse" href="#topUP">
+                            <span class="caret"></span>
+                            <i class="fas fa-battery-quarter"></i>
+                            <p>حساب مالی</p>
+                        </a>
+                        <div class="collapse" id="topUP">
+                            <ul class="nav nav-collapse">
+                                <li>
+                                    <a href="/user/topUp">
+                                        <span class="sub-item">شارژ حساب</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/user/payments">
+                                        <span class="sub-item">پرداخت ها</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <a data-bs-toggle="collapse" href="#setting" class="collapsed" aria-expanded="false">
+                            <span class="caret"></span>
+                            <i class="fas fa-cog"></i>
+                            <p>تنظیمات</p>
+                        </a>
+                        <div class="collapse" id="setting">
+                            <ul class="nav nav-collapse">
+                                <li>
+                                    <a href="/user/setting">
+                                        <span class="sub-item">تنظیمات</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="/user/message">
+                            <i class="fas fa-comment-alt"></i>
+                            <p>پیام ها</p>
+                            <span class="badge badge-success">4</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="widgets.html">
+                            <i class="fas fa-desktop"></i>
+                            <p>Widgets</p>
+                            <span class="badge badge-success">4</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="../../documentation/index.html">
+                            <i class="fas fa-file"></i>
+                            <p>Documentation</p>
+                            <span class="badge badge-secondary">1</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="/user/support">
+                            <i class="fas fa-headset"></i>
+                            <p>پشتیبانی</p>
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+
+    <!-- End Sidebar -->
+</div>
