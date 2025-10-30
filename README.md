@@ -45,8 +45,16 @@ to wait for a few second for each task to finish.
 
 AIDomainCrawler is vital part of the app since it determines the speed of the tasks execution based on schedulers, retry mechanism and so.
 
+## speed 
+
+Based on the speed of my pc and the internet bandwidth that I connected to,As far as I recall, I could crawl 1000 urls between 20 and 30 minutes considering wait time and retry mechanism.
+
 ## Note
 The AI part of the app is working as I expected, but it is incomplete , no perfect packaging structure is considered so accept my apologies.
 
 ## The crawler part
 The crawler part is incomplete. 
+
+## AI model - dataset
+
+The Ai model and dataset of almost 1000 websites is included in this project. 
