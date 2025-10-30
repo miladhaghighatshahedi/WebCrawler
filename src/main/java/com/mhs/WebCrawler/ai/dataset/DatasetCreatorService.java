@@ -24,7 +24,8 @@ public class DatasetCreatorService implements DatasetCreator {
 
     private final Logger logger = LoggerFactory.getLogger(DatasetCreatorService.class);
 
-    private static final String FILE_ADDRESS = "C:\\Users\\Milad\\Desktop\\My Stuff\\dataset.arff";
+    // update the directory
+    private static final String FILE_ADDRESS = "..\\dataset.arff";
 
     private final ExecutorService executorService = Executors.newFixedThreadPool(20); // Thread pool with 20 threads
 

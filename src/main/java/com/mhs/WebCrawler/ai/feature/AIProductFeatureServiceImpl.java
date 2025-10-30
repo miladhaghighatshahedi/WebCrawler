@@ -16,8 +16,6 @@ public class AIProductFeatureServiceImpl implements AIProductFeatureService {
     }
 
 
-
-
     public AIProductFeature createProductFeature(double[] features, String classLabel) throws IOException {
 
         AIProductFeature AIProductFeature = new AIProductFeature();

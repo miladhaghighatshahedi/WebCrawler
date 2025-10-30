@@ -16,8 +16,9 @@ public class ModelTrainerService implements ModelTrainer{
 
     private final Logger logger = LoggerFactory.getLogger(DatasetCreatorService.class);
 
-    private static final String FILE_ADDRESS = "C:\\Users\\Milad\\Desktop\\My Stuff\\dataset.arff";
-    private static final String MODEL_ADDRESS = "C:\\Users\\Milad\\Desktop\\My Stuff\\model.model";
+    // update the directory of these files
+    private static final String FILE_ADDRESS = "\\dataset.arff";
+    private static final String MODEL_ADDRESS = "\\model.model";
 
     private Instances dataset;
     private Classifier model;
